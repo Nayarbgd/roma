@@ -1,0 +1,89 @@
+Quiero crear una aplicación móvil Android llamada "Control Dulcería".
+
+La aplicación debe estar desarrollada con React + TypeScript y preparada para convertirse posteriormente en APK mediante Capacitor.
+
+Objetivo:
+Ayudar a una dulcería a gestionar ingredientes, recetas, costos, compras de materia prima, ventas y ganancias.
+
+La interfaz debe ser extremadamente simple, pensada para una persona mayor con poca experiencia tecnológica.
+
+Requisitos:
+
+1. Dashboard principal:
+
+* Inversión del día.
+* Ventas del día.
+* Ganancia estimada del día.
+* Producción del día.
+
+2. Módulo de ingredientes:
+
+* Crear ingrediente.
+* Editar ingrediente.
+* Eliminar ingrediente.
+* Cada ingrediente debe tener:
+
+  * Nombre.
+  * Precio actual.
+  * Unidad (libra, pomo, jarro, unidad, kilogramo u otra).
+* Los cambios de precio deben reflejarse automáticamente en todas las recetas.
+
+3. Módulo de recetas:
+
+* Crear receta.
+* Editar receta.
+* Eliminar receta.
+* Cada receta debe permitir seleccionar ingredientes existentes.
+* Cada ingrediente debe almacenar cantidad utilizada.
+* Cada receta debe almacenar cantidad producida.
+
+4. Calculadora automática:
+
+* Calcular costo total de producción.
+* Calcular costo por unidad.
+* No permitir cálculos si falta algún ingrediente o precio.
+* Mostrar mensajes claros indicando qué dato falta.
+
+5. Calculadora de precios:
+
+* Precio sugerido 1:2.
+* Precio sugerido 1:3.
+* Precio sugerido 1:4.
+* Margen personalizado.
+
+6. Registro de compras:
+
+* Fecha.
+* Ingrediente.
+* Cantidad.
+* Importe.
+* Historial filtrable por día, semana, mes y año.
+
+7. Registro de ventas:
+
+* Fecha.
+* Producto.
+* Cantidad.
+* Precio de venta.
+* Total vendido.
+
+8. Reportes:
+
+* Total invertido.
+* Total vendido.
+* Ganancia estimada.
+* Filtros por día, semana, mes y año.
+
+9. Persistencia:
+
+* Toda la información debe guardarse localmente.
+* Utilizar SQLite o almacenamiento local preparado para Capacitor.
+
+10. Diseño:
+
+* Botones grandes.
+* Texto grande.
+* Muy fácil de usar.
+* Optimizado para pantallas móviles.
+
+Genera la estructura completa del proyecto, las páginas, componentes, rutas, base de datos local y navegación.
